@@ -13,7 +13,7 @@ import Contact from "./pages/Contact";
 
 function App() {
   return (
-    <div className="font-sans scroll-smooth">
+    <div className="scroll-smooth">
       <Navbar />
       <main>
         <section id="home" className="min-h-screen flex items-center justify-center bg-gray-100">
